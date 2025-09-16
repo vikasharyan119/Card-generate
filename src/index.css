@@ -1,0 +1,112 @@
+body {
+  font-family: sans-serif;
+  background: linear-gradient(to bottom right, #62a7d5, #c7d2fe);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.header {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.form, .card {
+  flex: 1;
+  background: #d68b8b;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(195, 121, 121, 0.1);
+  min-width: 300px;
+}
+
+.sub-header {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+
+.button-group {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.button-group button {
+  flex: 1;
+  padding: 0.7rem;
+  border: none;
+  background-color: #6b7692;
+  color: rgb(209, 130, 130);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.button-group .secondary {
+  background-color: #6b7280;
+}
+
+.preview {
+  text-align: center;
+}
+
+.preview .avatar {
+  width: 80px;
+  height: 80px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.preview .avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.preview p {
+  margin: 0.5rem 0;
+}
+
+.bio {
+  background: rgb(142, 142, 212);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-top: 1rem;
+}
+
+.placeholder {
+  text-align: center;
+  color: #555;
+  opacity: 0.7;
+}
